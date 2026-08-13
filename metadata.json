@@ -1,0 +1,6 @@
+{
+  "name": "Lithos - Deep Time Geology",
+  "description": "Full-screen dark hero experience for Lithos geology brand with cursor spotlight image mask reveal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
